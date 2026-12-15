@@ -13,4 +13,5 @@ Every row has a severity and a size; keep the table ordered by severity (High, M
 
 | Issue | Severity | Size | Summary |
 | --- | --- | --- | --- |
+| [Hibernate 7 writes CHECK constraints for converted enums](hibernate-7-enum-check-constraints.md) | Low | M | Hibernate 7 adds an enum CHECK to the converted columns of `aresmessage`, so the update to 7.x is blocked. |
 | [Times with a minus sign are dropped](minus-times-are-dropped.md) | Low | S | Finish and split times with `TimeMarker.Minus` are dropped; seen only before the start of a heat, meaning unknown. |
