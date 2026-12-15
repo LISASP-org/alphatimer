@@ -46,7 +46,7 @@
         <nrjavaserial.version>5.2.1</nrjavaserial.version>
         <jetbrains.annotations.version>26.1.0</jetbrains.annotations.version>
         <logback.version>1.6.8</logback.version>
-        <jline.version>3.30.17</jline.version>
+        <jline.version>4.7.1</jline.version>
         <lanterna.version>3.1.5</lanterna.version>
         <slf4j.version>2.0.20</slf4j.version>
         <hibernate.version>6.6.59.Final</hibernate.version>
