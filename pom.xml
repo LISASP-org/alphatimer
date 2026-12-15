@@ -39,7 +39,7 @@
         <basics.version>1.0.3</basics.version>
         <lombok.version>1.18.46</lombok.version>
         <sqlite.version>3.53.2.0</sqlite.version>
-        <jutils.version>18.0.2</jutils.version>
+        <jutils.version>19.0.0</jutils.version>
         <filechooser.version>1.0.0-SNAPSHOT</filechooser.version>
         <!-- Must match the JavaFX version of filechooser; the distribution adds the JavaFX jars of each platform. -->
         <javafx.version>25.0.4</javafx.version>
