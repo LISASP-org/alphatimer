@@ -12,6 +12,8 @@ Every row has a severity and a size; keep the table ordered by severity (High, M
 
 | Chore | Severity | Size | Summary |
 | --- | --- | --- | --- |
+| [The api/implementation rule is not enforced](enforce-api-module-rule.md) | Medium | M | Front ends import implementation packages through transitive dependencies (43 imports); no build check |
+| [Hibernate alters project files beside SchemaMigrations](hibernate-schema-update.md) | Medium | M | `hbm2ddl=update` lets the Hibernate version decide DDL on users' files |
 | [Associate `.timing` files in the JAuswertung installer](associate-timing-files.md) | Low | S | Register `.timing` files with the AlphaTiming launcher in the install4j project; blocked by opening a project from the command line |
 | [serial-api holds types nobody uses](serial-api-dead-types.md) | Low | S | `SerialConnectionBuilder`, `Storage`, `NotEnoughSerialPortsException` and what only they use look like AlphaServer leftovers |
 | [ares-serial-api holds the byte events of ares-serial](ares-serial-api-byte-events.md) | Low | M | The byte-level input events are only used by `alphatimer-ares-serial`; move them there |
