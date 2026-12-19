@@ -12,7 +12,6 @@ Every row has a severity and a size; keep the table ordered by severity (High, M
 
 | Chore | Severity | Size | Summary |
 | --- | --- | --- | --- |
-| [javafx.version differs from filechooser's](javafx-version-mismatch.md) | Medium | S | 25.0.4 here, 25.0.5.1 in filechooser and JAuswertung, although `AGENTS.md` requires them to match |
 | [The api/implementation rule is not enforced](enforce-api-module-rule.md) | Medium | M | Front ends import implementation packages through transitive dependencies (43 imports); no build check |
 | [Hibernate alters project files beside SchemaMigrations](hibernate-schema-update.md) | Medium | M | `hbm2ddl=update` lets the Hibernate version decide DDL on users' files |
 | [Associate `.timing` files in the JAuswertung installer](associate-timing-files.md) | Low | S | Register `.timing` files with the AlphaTiming launcher in the install4j project; blocked by opening a project from the command line |
