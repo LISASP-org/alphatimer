@@ -18,5 +18,17 @@ but no endpoint serves it.
   change without changing the contract.
 - **Depends on:** the extended heat model (split and backup times, penalty flags, ReadyToStart, heats rebuilt from
   `aresmessage`), designed in `docs/superpowers/specs/`.
-- **Open questions:** the exact resources below `/timing` (e.g. one heat by event and heat number); how the format is
-  versioned; when the legacy endpoints are removed.
+- **Contract:** the endpoint is the designed contract between AlphaTiming and JAuswertung that the legacy format never
+  was (Found by the overall architecture review of 2026-12-19). Today's contract is the XStream form of AlphaServer's classes (`<AlphaServer.Heat …>`): no version, heat
+  identity by event and heat number only, which JAuswertung re-maps heuristically (`HeatMatchingMode`), and its types
+  are used directly in JAuswertung's panels. Splits, penalties, rounds and lane numbering stop at that seam.
+  - Every response carries a `formatVersion`; JAuswertung rejects a newer major version instead of misreading it.
+  - Heat identity includes the round (and the competition key), not only event and heat number.
+  - The contract covers both directions: what JAuswertung sends to the timing system (start lists, the ids it assigns),
+    so matching becomes a lookup. Today the outbound half lives in JAuswertung's `jauswertung-ares` and shares no
+    definition with the inbound one.
+  - The response types live in a released api module owned by AlphaTiming, with producer-written fixtures that
+    JAuswertung replays in its tests (as `HttpTimesSourceTest` does for the legacy XML).
+  - The legacy endpoints are frozen once `/timing` exists and get a removal date.
+- **Open questions:** the exact resources below `/timing` (e.g. one heat by event, round and heat number); the
+  versioning rule (major/minor); the removal date of the legacy endpoints.
